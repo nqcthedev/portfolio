@@ -154,21 +154,6 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "AI Video Factory",
-    description:
-      "Open-source topic-to-video pipeline: generates the script, voice-over, word-level captions and visuals, then renders Shorts / 16:9 video with ffmpeg.",
-    stack: ["TypeScript", "Node.js", "ffmpeg", "zod", "Vitest", "Docker"],
-    highlights: [
-      "Script generation with OpenAI / Gemini and schema validation",
-      "Voice-over with provider fallback",
-      "Word-level captions and ffmpeg rendering for 9:16 and 16:9",
-      "Cached, resumable pipeline stages",
-    ],
-    github: "https://github.com/nqcthedev/ai-video-factory",
-    color: "#f59e0b",
-    featured: true,
-  },
-  {
     title: "4K Movie",
     description:
       "Movie-streaming web app with multi-provider auth, i18n, dark/light theme, and nested comments system.",
