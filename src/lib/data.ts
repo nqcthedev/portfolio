@@ -28,7 +28,7 @@ export const SKILLS = {
     "Socket.io",
     "React Hook Form",
     "Material-UI / Ant Design",
-    "Jest / Vitest / RTL",
+    "Jest / Vitest",
     "JWT Auth",
   ],
   devops: [
@@ -67,18 +67,18 @@ export const SKILLS = {
 export const EXPERIENCES = [
   {
     company: "Self-employed",
-    role: "Freelance Full-Stack Developer & Founder",
-    period: "Jan 2025 – Present",
+    role: "Independent Full-Stack Developer",
+    period: "Sep 2024 – Present",
     location: "Ho Chi Minh City, VN",
-    project: "AI Content Automation · Entertainment Blog",
+    project: "AI Content Automation",
     description:
-      "Two self-built products, both revenue / traffic-generating",
-    stack: ["Next.js", "Node.js", "TypeScript", "MongoDB", "OpenAI API", "Gemini API", "TTS"],
+      "Self-built AI content-production pipeline, running in production",
+    stack: ["Node.js", "TypeScript", "OpenAI API", "Gemini API", "TTS"],
     highlights: [
-      "AI Content Automation: end-to-end pipeline — LLM scripting (OpenAI/Gemini) → TTS → scheduled runs → multi-provider fallback",
-      "Operated as a product: 3 YouTube properties, 1.8M+ subscribers, 3,000+ videos, $20K+ revenue",
-      "Entertainment Blog: Next.js 14 + Node + MongoDB, 10k+ monthly visitors, 10 keywords Google page 1, +30% organic",
-      "AI-native workflow: Claude Code + Codex daily for scaffolding, refactoring, debugging; prompt engineering and OpenAI-vs-Gemini evaluation in production",
+      "End-to-end pipeline — LLM scripting (OpenAI/Gemini) → TTS → scheduled batch runs → multi-provider fallback on rate-limit / error",
+      "Runs in production across 3 YouTube channels: 1.8M+ subscribers, $20K+ channel revenue",
+      "Own the full lifecycle solo: architecture, prompt engineering, OpenAI-vs-Gemini evaluation, token-cost monitoring, incident handling",
+      "AI-native workflow: Claude Code + Codex daily for scaffolding, refactoring, debugging",
     ],
     color: "#f59e0b",
   },
@@ -92,10 +92,11 @@ export const EXPERIENCES = [
       "Open-source peer-to-peer cryptocurrency exchange platform",
     stack: ["Next.js", "Node.js", "MongoDB", "Web3.js", "Ethers.js"],
     highlights: [
-      "Built full-stack marketing & blog platform enabling 200+ articles",
       "Integrated Web3.js & Ethers.js for real-time on-chain data queries",
       "Decentralized auth combining JWT + wallet-signature verification",
       "Led migration to Next.js App Router improving DX across team",
+      "Built full-stack marketing & blog platform enabling 200+ articles",
+      "Release pipeline: Docker + GitHub Actions CI/CD to AWS EC2",
     ],
     color: "#00d4ff",
   },
@@ -117,10 +118,10 @@ export const EXPERIENCES = [
       "Framer Motion",
     ],
     highlights: [
-      "Built 3 real-time game interfaces with sub-100ms latency",
-      "Animation system at 60fps on mid-tier mobile devices",
+      "Built 3 real-time game interfaces on Socket.io game-state events",
+      "Framer Motion animation system tuned for mid-tier mobile devices",
       "Edge-case handling: disconnects, race conditions, replay",
-      "Used AI-assisted research for product discovery and feature specs",
+      "Integrated login / auth REST API for concurrent multiplayer sessions",
     ],
     color: "#9333ea",
   },
@@ -135,7 +136,7 @@ export const EXPERIENCES = [
       "React",
       "TypeScript",
       "Redux Toolkit",
-      "RTK Query",
+      "Redux-Saga",
       "React Hook Form",
       "Next.js",
       "Material-UI",
@@ -143,9 +144,10 @@ export const EXPERIENCES = [
     ],
     highlights: [
       "Owned UI & business logic for 7 core modules in WHIZZ",
-      "Responsive layouts across mobile/tablet/desktop",
+      "WHIZZ Contracts: create/edit forms, appendix & liquidation flows, in-app PDF viewing",
       "Built TABTAB-ASIAN base layout, search, filters, and REST API flows",
-      "Also shipped VSTAR-SCHOOL (Vue 2) and P-INVOICE template builder",
+      "P-INVOICE (pinvoice.vn e-invoice platform): independently built the WYSIWYG invoice-template builder on CKEditor 5 — dynamic data fields, drag-and-drop layout, preview and PDF export",
+      "Also shipped VSTAR-SCHOOL school-management modules (Vue 2)",
     ],
     color: "#10b981",
   },
@@ -155,7 +157,7 @@ export const PROJECTS = [
   {
     title: "4K Movie",
     description:
-      "Full-stack movie streaming web app with multi-provider auth, i18n, dark/light theme, and nested comments system.",
+      "Movie-streaming web app with multi-provider auth, i18n, dark/light theme, and nested comments system.",
     stack: [
       "Vite",
       "React",
@@ -184,12 +186,12 @@ export const PROJECTS = [
   {
     title: "Entertainment Blog",
     description:
-      "Production blog platform serving 10k+ monthly visitors with full SEO strategy achieving 10 Google page-1 rankings.",
+      "Freelance client project: production blog platform serving 10k+ monthly visitors, with technical SEO achieving 10 Google page-1 rankings.",
     stack: ["Next.js 14", "Node.js", "MongoDB", "Material-UI"],
     highlights: [
       "10k+ monthly visitors",
       "10 keywords ranked Google page 1",
-      "organic traffic improvement",
+      "Organic traffic up ~30%",
       "Core Web Vitals optimization",
     ],
     color: "#9333ea",
@@ -231,8 +233,8 @@ export const YOUTUBE_CHANNELS = [
 ];
 
 export const STATS = [
-  { label: "Years Experience", value: "3+", icon: "code" },
+  { label: "Years Experience", value: "4+", icon: "code" },
   { label: "YouTube Subscribers", value: "1.8M+", icon: "users" },
   { label: "Lifetime Views", value: "1.65B+", icon: "eye" },
-  { label: "Videos Published", value: "3000+", icon: "video" },
+  { label: "Channel Revenue", value: "$20K+", icon: "video" },
 ];

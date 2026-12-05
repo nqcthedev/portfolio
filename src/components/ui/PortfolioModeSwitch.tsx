@@ -34,7 +34,7 @@ const MODES: ModeConfig[] = [
     description:
       "Fast scan for role fit: stack evidence, production timeline, CV, and direct contact.",
     proof: "React / Next.js fullstack fit",
-    signals: ["CV ready", "3+ years", "React / Next", "Node / Mongo"],
+    signals: ["CV ready", "4+ years", "React / Next", "Node / Mongo"],
     route: [
       { label: "About", href: "#about" },
       { label: "Skills", href: "#skills" },

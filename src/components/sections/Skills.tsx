@@ -192,7 +192,7 @@ export default function Skills() {
               transition={{ delay: 0.2 }}
               className="text-sm text-white/45 max-w-xs"
             >
-              3+ years production · daily AI pair programming
+              4+ years hands-on · daily AI pair programming
             </motion.p>
           </div>
         </motion.div>
