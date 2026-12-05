@@ -170,8 +170,8 @@ export default function YouTube() {
               {[
                 { icon: Award, label: "Play Buttons", value: "3", sub: "Gold + 2 Silver" },
                 { icon: TrendingUp, label: "Retention", value: "High", sub: "avg duration" },
-                { icon: Play, label: "Published", value: "3,000+", sub: "videos" },
-                { icon: TrendingUp, label: "Cadence", value: "~100/wk", sub: "peak ops" },
+                { icon: Play, label: "Subscribers", value: "1.8M+", sub: "3 channels" },
+                { icon: TrendingUp, label: "Revenue", value: "$20K+", sub: "channels" },
               ].map(({ icon: Icon, label, value, sub }) => (
                 <div key={label} className="metric-cell rounded-lg p-4 text-center">
                   <Icon size={16} className="mx-auto mb-2 text-[#f59e0b]/60" />

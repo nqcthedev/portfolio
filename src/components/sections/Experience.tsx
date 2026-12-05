@@ -166,16 +166,16 @@ export default function Experience() {
               <div className="flex flex-wrap items-start justify-between gap-3 mb-2">
                 <div>
                   <span className="text-xs font-bold text-[#6366f1]/80 uppercase tracking-wider">
-                    Side project
+                    Freelance · part-time
                   </span>
                   <h3 className="font-bold text-white/70 text-sm mt-0.5">
                     Entertainment Blog Platform
                   </h3>
                 </div>
-                <span className="font-mono text-xs text-white/25">Oct 2023 – Jan 2025</span>
+                <span className="font-mono text-xs text-white/25">Oct 2023 – Dec 2024</span>
               </div>
               <p className="text-xs text-white/35 mb-3">
-                Next.js 14 + Node.js + MongoDB · 10k+ monthly visitors · 10 Google page-1 keywords · organic traffic improvement
+                Next.js 14 + Node.js + MongoDB · 10k+ monthly visitors · 10 Google page-1 keywords · organic traffic up ~30%
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {["Next.js 14", "Node.js", "MongoDB", "SEO", "Search Console"].map((t) => (

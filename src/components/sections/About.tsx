@@ -120,16 +120,15 @@ export default function About() {
                 <p>
                   I&apos;m a{" "}
                   <span className="text-white/80">Full-Stack Developer (React / Next.js / TypeScript / Node.js)</span>{" "}
-                  with 3+ years shipping production web apps — from blockchain P2P
+                  with 4+ years of hands-on experience shipping web apps — from blockchain P2P
                   exchanges to real-estate platforms and B2B SaaS — front-end leaning,
                   with <span className="text-white/80">Node.js / Express / MongoDB</span>{" "}
                   for end-to-end delivery.
                 </p>
                 <p>
-                  Since Jan 2025 I&apos;ve worked{" "}
-                  <span className="text-white/80">freelance</span> — building and operating my
-                  own products: an SEO-driven blog platform (Next.js 14, 10k+ monthly visitors)
-                  and an AI content-automation pipeline (Node.js, OpenAI &amp; Gemini APIs, TTS)
+                  Since Sep 2024 I&apos;ve worked{" "}
+                  <span className="text-white/80">independently</span> — building and operating
+                  an AI content-automation pipeline (Node.js, OpenAI &amp; Gemini APIs, TTS)
                   serving my own media properties at{" "}
                   <span className="text-[#f59e0b]/90 font-semibold">1.8M+ subscribers</span>{" "}
                   and{" "}
@@ -230,9 +229,7 @@ export default function About() {
                       YouTube Gold Play Button
                     </div>
                     <div className="text-xs text-white/40 leading-relaxed">
-                      1M subscribers milestone on wilderness cooking channel —
-                      3,000+ videos published, 100 videos/week cadence for 24+
-                      months
+                      1M subscribers milestone on wilderness cooking channel
                     </div>
                   </div>
                 </div>
