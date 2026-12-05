@@ -146,7 +146,7 @@ export const EXPERIENCES = [
       "Owned UI & business logic for 7 core modules in WHIZZ",
       "Responsive layouts across mobile/tablet/desktop",
       "Built TABTAB-ASIAN base layout, search, filters, and REST API flows",
-      "P-INVOICE: independently researched and built the WYSIWYG invoice-template builder (CKEditor 5)",
+      "P-INVOICE (pinvoice.vn e-invoice platform): independently researched and built the WYSIWYG invoice-template builder (CKEditor 5)",
       "Also shipped VSTAR-SCHOOL school-management modules (Vue 2)",
     ],
     color: "#10b981",
