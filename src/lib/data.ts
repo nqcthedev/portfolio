@@ -136,7 +136,7 @@ export const EXPERIENCES = [
       "React",
       "TypeScript",
       "Redux Toolkit",
-      "RTK Query",
+      "Redux-Saga",
       "React Hook Form",
       "Next.js",
       "Material-UI",
@@ -144,7 +144,7 @@ export const EXPERIENCES = [
     ],
     highlights: [
       "Owned UI & business logic for 7 core modules in WHIZZ",
-      "Responsive layouts across mobile/tablet/desktop",
+      "WHIZZ Contracts: create/edit forms, appendix & liquidation flows, in-app PDF viewing",
       "Built TABTAB-ASIAN base layout, search, filters, and REST API flows",
       "P-INVOICE (pinvoice.vn e-invoice platform): independently researched and built the WYSIWYG invoice-template builder (CKEditor 5)",
       "Also shipped VSTAR-SCHOOL school-management modules (Vue 2)",
